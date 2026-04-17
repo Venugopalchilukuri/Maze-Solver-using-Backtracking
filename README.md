@@ -50,3 +50,8 @@ maze = [
 ]
 ```
 Make sure `maze[0][0]` and the end point are `1` to guarantee a starting path.
+
+📄 License
+This project is licensed under the MIT License.
+
+⭐ If you like this project, consider starring the repository on GitHub.
